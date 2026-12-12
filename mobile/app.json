@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "TaskMate",
+    "slug": "taskmate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "taskmate",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.taskmate.app"
+    },
+    "android": {
+      "package": "com.taskmate.app",
+      "versionCode": 2,
+      "edgeToEdgeEnabled": true,
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-status-bar",
+      "@react-native-community/datetimepicker",
+      "expo-font",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "2290a34d-8033-4f05-b1f0-18384ffccd98"
+      }
+    },
+    "owner": "junaidalimohammed"
+  }
+}
